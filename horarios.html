@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Horarios | Villa Ballester - Zárate</title>
+  <meta name="description" content="Horarios del ramal Villa Ballester - Zárate de la Línea Mitre. Información de frecuencias y próximos trenes." />
+  <link rel="stylesheet" href="css1.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Tren Villa Ballester</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="horarios.html" class="active" aria-current="page">Horarios</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="accesibilidad.html">Accesibilidad</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search-bar" role="search" action="#" aria-label="Buscar estación, viaje, línea o ramal">
+          <input class="search-input" type="search" placeholder="Buscar estación, viaje, línea o ramal..." aria-label="Buscar estación, viaje, línea o ramal" />
+        </form>
+        <div class="header-tools">
+          <button type="button" class="icon-button" aria-label="Favoritos">★ Favoritos</button>
+          <div class="clock" id="site-clock" aria-live="polite">00:00:00</div>
+          <button type="button" class="icon-button" id="theme-toggle" aria-label="Cambiar tema">☾</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="schedule-panel container">
+    <div class="view-switch" role="tablist" aria-label="Cambiar vista de horarios">
+      <button type="button" class="view-button active" role="tab" aria-selected="true">Recorrido</button>
+      <button type="button" class="view-button" role="tab" aria-selected="false">Alfabético</button>
+    </div>
+
+    <section class="schedule-grid" aria-label="Tarjetas de próximos trenes por estación">
+      <article class="station-card">
+        <h2 class="card-title">Villa Ballester</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">20:38</span>
+              <span class="schedule-eta">en 34 min</span>
+            </div>
+            <span class="status-badge badge-delayed">Demorado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:32</span>
+              <span class="schedule-eta">en 1 h 28 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:44</span>
+              <span class="schedule-eta">en 2 h 6 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div class="schedule-label-group">
+              <span class="platform">2</span>
+              <div>
+                <span class="schedule-time">21:10</span>
+                <span class="schedule-eta">en 1 h 1 min</span>
+              </div>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:22</span>
+              <span class="schedule-eta">en 2 h 11 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Bancalari</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">20:22</span>
+              <span class="schedule-eta">en 18 min</span>
+            </div>
+            <span class="status-badge badge-delayed">Demorado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:16</span>
+              <span class="schedule-eta">en 1 h 12 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:28</span>
+              <span class="schedule-eta">en 2 h 24 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div class="schedule-label-group">
+              <span class="platform">1</span>
+              <div>
+                <span class="schedule-time">21:28</span>
+                <span class="schedule-eta">en 1 h 12 min</span>
+              </div>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:40</span>
+              <span class="schedule-eta">en 2 h 24 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Gral. Pacheco</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">20:17</span>
+              <span class="schedule-eta">en 13 min</span>
+            </div>
+            <span class="status-badge badge-delayed">Demorado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:11</span>
+              <span class="schedule-eta">en 1 h 7 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:23</span>
+              <span class="schedule-eta">en 2 h 19 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div class="schedule-label-group">
+              <span class="platform">2</span>
+              <div>
+                <span class="schedule-time">21:32</span>
+                <span class="schedule-eta">en 1 h 22 min</span>
+              </div>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:44</span>
+              <span class="schedule-eta">en 2 h 40 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Benavídez</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">20:01</span>
+              <span class="schedule-eta">en 57 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:45</span>
+              <span class="schedule-eta">en 1 h 41 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:54</span>
+              <span class="schedule-eta">en 2 h 49 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div class="schedule-label-group">
+              <span class="platform">1</span>
+              <div>
+                <span class="schedule-time">21:42</span>
+                <span class="schedule-eta">en 1 h 44 min</span>
+              </div>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:54</span>
+              <span class="schedule-eta">en 2 h 41 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Ing. Maschwitz</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">20:00</span>
+              <span class="schedule-eta">en 56 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">20:54</span>
+              <span class="schedule-eta">en 1 h 50 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Abordando</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:06</span>
+              <span class="schedule-eta">en 2 h 2 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div class="schedule-label-group">
+              <span class="platform">2</span>
+              <div>
+                <span class="schedule-time">21:48</span>
+                <span class="schedule-eta">en 1 h 44 min</span>
+              </div>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">23:00</span>
+              <span class="schedule-eta">en 2 h 56 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Escobar</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">20:43</span>
+              <span class="schedule-eta">en 1 h 3 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:55</span>
+              <span class="schedule-eta">en 2 h 15 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">23:42</span>
+              <span class="schedule-eta">en 4 h 2 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:00</span>
+              <span class="schedule-eta">en 2 h 20 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">23:11</span>
+              <span class="schedule-eta">en 3 h 31 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Río Luján</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:43</span>
+              <span class="schedule-eta">en 1 h 59 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:31</span>
+              <span class="schedule-eta">en 2 h 47 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:12</span>
+              <span class="schedule-eta">en 2 h 32 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Otamendi</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:36</span>
+              <span class="schedule-eta">en 1 h 32 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">23:49</span>
+              <span class="schedule-eta">en 3 h 45 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:19</span>
+              <span class="schedule-eta">en 2 h 39 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Campana</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:27</span>
+              <span class="schedule-eta">en 1 h 23 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">23:42</span>
+              <span class="schedule-eta">en 3 h 38 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:28</span>
+              <span class="schedule-eta">en 2 h 24 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Kilómetro 83</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:22</span>
+              <span class="schedule-eta">en 1 h 18 min</span>
+            </div>
+            <span class="status-badge badge-ahead">Adelantado</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">23:33</span>
+              <span class="schedule-eta">en 3 h 29 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:33</span>
+              <span class="schedule-eta">en 2 h 29 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="station-card">
+        <h2 class="card-title">Zárate</h2>
+        <p class="card-subtitle">SENTIDO VILLA BALLESTER:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">21:09</span>
+              <span class="schedule-eta">en 1 h 5 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">23:28</span>
+              <span class="schedule-eta">en 3 h 24 min</span>
+            </div>
+            <span class="status-badge badge-scheduled">Prog.</span>
+          </div>
+        </div>
+
+        <p class="card-subtitle">SENTIDO ZÁRATE:</p>
+        <div class="schedule-group">
+          <div class="schedule-row">
+            <div>
+              <span class="schedule-time">22:45</span>
+              <span class="schedule-eta">en 2 h 41 min</span>
+            </div>
+            <span class="status-badge badge-on-time">En hora</span>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Ramal Villa Ballester - Zárate | Línea Mitre</p>
+      <p>Consulta siempre el servicio oficial antes de tu viaje.</p>
+    </div>
+  </footer>
+  <script src="theme.js"></script>
+</body>
+</html>

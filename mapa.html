@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mapa de estaciones | Línea Mitre Villa Ballester - Zárate</title>
+  <meta name="description" content="Mapa interactivo de la Línea Mitre ramal Villa Ballester - Zárate con estaciones, recorrido y métricas." />
+  <link rel="stylesheet" href="css1.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-3i+R0G6FfJy0y/FZtN/MFzq14f9oeQjAz6eboE5r0N0=" crossorigin="" />
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Tren Villa Ballester</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="mapa.html" class="active" aria-current="page">Mapa</a>
+        <a href="accesibilidad.html">Accesibilidad</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search-bar" role="search" action="#" aria-label="Buscar estación, viaje, línea o ramal">
+          <input class="search-input" type="search" placeholder="Buscar estación, viaje, línea o ramal..." aria-label="Buscar estación, viaje, línea o ramal" />
+        </form>
+        <div class="header-tools">
+          <button type="button" class="icon-button" aria-label="Favoritos">★ Favoritos</button>
+          <div class="clock" id="site-clock" aria-live="polite">00:00:00</div>
+          <button type="button" class="icon-button" id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="station-map-panel container" aria-label="Mapa de estaciones de la Línea Mitre Villa Ballester - Zárate">
+      <div class="map-header">
+        <div class="map-header-left">
+          <h1 class="map-section-title">Mapa de estaciones — Línea Mitre</h1>
+          <p class="map-section-subtitle">Recorrido Villa Ballester → Zárate · 11 estaciones · Servicio diésel</p>
+          <p class="map-section-note">Hacé clic en una estación para ver detalles</p>
+        </div>
+        <div class="map-action-group">
+          <button type="button" id="btn-center" class="map-button">Centrar</button>
+          <button type="button" id="btn-full-route" class="map-button">Ver recorrido completo</button>
+        </div>
+      </div>
+
+      <div id="map" role="application" aria-label="Mapa interactivo de estaciones"></div>
+
+      <div class="metrics-footer" aria-label="Métricas del recorrido">
+        <div class="metric-card">
+          <span class="metric-number">11</span>
+          <span class="metric-label">Estaciones</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-number">~72 km</span>
+          <span class="metric-label">Distancia</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-number">~2 h 15 min</span>
+          <span class="metric-label">Tiempo estimado</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-number">30 min</span>
+          <span class="metric-label">Frecuencia promedio</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Ramal Villa Ballester - Zárate | Línea Mitre</p>
+      <p>Mapeo interactivo de estaciones y recorrido con Leaflet y OpenStreetMap.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="theme.js" defer></script>
+  <script src="mapa.js" defer></script>
+</body>
+</html>

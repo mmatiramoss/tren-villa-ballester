@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accesibilidad | Tren Villa Ballester</title>
+  <meta name="description" content="Características de accesibilidad del Tren Villa Ballester y de la propia web, diseñadas para una experiencia inclusiva." />
+  <link rel="stylesheet" href="css1.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Tren Villa Ballester</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="accesibilidad.html" class="active" aria-current="page">Accesibilidad</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search-bar" role="search" action="#" aria-label="Buscar estación, viaje, línea o ramal">
+          <input class="search-input" type="search" placeholder="Buscar estación, viaje, línea o ramal..." aria-label="Buscar estación, viaje, línea o ramal" />
+        </form>
+        <div class="header-tools">
+          <button type="button" class="icon-button" aria-label="Favoritos">★ Favoritos</button>
+          <div class="clock" id="site-clock" aria-live="polite">00:00:00</div>
+          <button type="button" class="icon-button" id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="accessibility-hero container" aria-labelledby="accesibilidad-title">
+      <div>
+        <p class="eyebrow">Experiencia inclusiva</p>
+        <h1 id="accesibilidad-title">Accesibilidad para viajeros y navegadores</h1>
+        <p class="hero-copy">Esta sección describe cómo el ramal Villa Ballester - Zárate y su sitio web fueron diseñados para ser accesibles, claros y cómodos para todas las personas.</p>
+      </div>
+      <div class="hero-pill-group" aria-hidden="true">
+        <span class="hero-pill">WCAG AA / AAA</span>
+        <span class="hero-pill">Teclado y foco visible</span>
+        <span class="hero-pill">Contraste alto</span>
+      </div>
+    </section>
+
+    <section class="accessibility-panel container" aria-labelledby="infraestructura-title">
+      <div class="accessibility-panel-header">
+        <div>
+          <span class="section-label">Infraestructura</span>
+          <h2 id="infraestructura-title">Accesibilidad en Estaciones</h2>
+          <p class="section-copy">Las estaciones del ramal cuentan con soluciones físicas y señalización inclusiva para brindar una experiencia segura y accesible.</p>
+        </div>
+      </div>
+      <div class="accessibility-grid">
+        <article class="accessibility-card" tabindex="0" aria-label="Rampas de acceso y plataformas niveladas">
+          <span class="card-icon" aria-hidden="true">↕</span>
+          <h3>Rampas y plataformas niveladas</h3>
+          <p>Accesos sin barreras y plataformas adaptadas para facilitar el embarque y desembarque de personas con movilidad reducida.</p>
+        </article>
+        <article class="accessibility-card" tabindex="0" aria-label="Espacios reservados para sillas de ruedas">
+          <span class="card-icon" aria-hidden="true">♿</span>
+          <h3>Espacios reservados</h3>
+          <p>Áreas específicas para sillas de ruedas garantizan viajes cómodos y seguros en el tren y en el andén.</p>
+        </article>
+        <article class="accessibility-card" tabindex="0" aria-label="Señalización clara y táctil">
+          <span class="card-icon" aria-hidden="true">⠿</span>
+          <h3>Señalización táctil</h3>
+          <p>Pasamanos con Braille y señales hápticas para que las personas con baja visión se orienten de forma autónoma.</p>
+        </article>
+        <article class="accessibility-card" tabindex="0" aria-label="Información visual y sonora">
+          <span class="card-icon" aria-hidden="true">🔊</span>
+          <h3>Información visual y sonora</h3>
+          <p>Cartelería LED de alta visibilidad y anuncios de audio claros sobre próximos trenes y cambios de andén.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="accessibility-panel container" aria-labelledby="digital-title">
+      <div class="accessibility-panel-header">
+        <div>
+          <span class="section-label">Diseño digital</span>
+          <h2 id="digital-title">Accesibilidad digital</h2>
+          <p class="section-copy">La interfaz web está pensada para ser clara, legible y navegable mediante teclado, con soporte semántico completo.</p>
+        </div>
+      </div>
+      <div class="accessibility-grid">
+        <article class="accessibility-card" tabindex="0" aria-label="Contraste adecuado de colores para legibilidad">
+          <span class="card-icon" aria-hidden="true">🎨</span>
+          <h3>Contraste adecuado</h3>
+          <p>Los colores del texto y fondos cumplen con estándares AA/AAA para garantizar legibilidad máxima en fondo oscuro.</p>
+        </article>
+        <article class="accessibility-card" tabindex="0" aria-label="Tipografía legible sans-serif">
+          <span class="card-icon" aria-hidden="true">🔤</span>
+          <h3>Tipografía legible</h3>
+          <p>Usamos una fuente sans-serif clara con tamaño y espaciado óptimos para reducir la fatiga visual.</p>
+        </article>
+        <article class="accessibility-card" tabindex="0" aria-label="Navegación clara con etiquetas semánticas">
+          <span class="card-icon" aria-hidden="true">🧭</span>
+          <h3>Navegación clara</h3>
+          <p>Menus estructurados, secciones semánticas y recorrido lógico para encontrar contenido sin esfuerzo.</p>
+        </article>
+        <article class="accessibility-card" tabindex="0" aria-label="Foco visible para navegación por teclado">
+          <span class="card-icon" aria-hidden="true">⌨️</span>
+          <h3>Foco visible</h3>
+          <p>Interacciones enfocables muestran bordes contrastados para usuarios que navegan con teclado.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Tren Villa Ballester — experiencia accesible para todos los usuarios.</p>
+      <p>Diseño oscuro, inclusivo y compatible con estándares WCAG.</p>
+    </div>
+  </footer>
+
+  <script src="theme.js" defer></script>
+</body>
+</html>

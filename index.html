@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramal Villa Ballester - Zárate | Línea Mitre</title>
+  <meta name="description" content="Servicio diésel Villa Ballester - Zárate de la Línea Mitre. Información de paradas, horarios, accesibilidad y recorrido." />
+  <link rel="stylesheet" href="css1.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Tren Villa Ballester</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html" class="active" aria-current="page">Inicio</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="accesibilidad.html">Accesibilidad</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search-bar" role="search" action="#" aria-label="Buscar estación, viaje, línea o ramal">
+          <input class="search-input" type="search" placeholder="Buscar estación, viaje, línea o ramal..." aria-label="Buscar estación, viaje, línea o ramal" />
+        </form>
+        <div class="header-tools">
+          <button type="button" class="icon-button" aria-label="Favoritos">★ Favoritos</button>
+          <div class="clock" id="site-clock" aria-live="polite">00:00:00</div>
+          <button type="button" class="icon-button" id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="map-panel container" aria-label="Mapa del recorrido Villa Ballester - Zárate">
+      <div class="map-lead">
+        <div class="map-label">▲ SENTIDO VILLA BALLESTER</div>
+        <div class="map-title">Villa Ballester - Zárate</div>
+        <div class="map-label">▼ SENTIDO ZÁRATE</div>
+      </div>
+
+      <div class="map-grid">
+        <div class="track-column left-track" aria-label="Sentido Villa Ballester">
+          <div class="track-line"></div>
+          <div class="station-node active" aria-label="Villa Ballester"></div>
+          <div class="station-node" aria-label="Bancalari"></div>
+          <div class="station-node" aria-label="Pacheco"></div>
+          <div class="station-node" aria-label="Benavídez"></div>
+          <div class="station-node" aria-label="Ing. Maschwitz"></div>
+          <div class="station-node" aria-label="Escobar"></div>
+          <div class="station-node" aria-label="Río Luján"></div>
+          <div class="station-node" aria-label="Otamendi"></div>
+          <div class="station-node" aria-label="Campana"></div>
+          <div class="station-node" aria-label="Km 83"></div>
+          <div class="station-node active" aria-label="Zárate"></div>
+          <div class="train-marker train-left" aria-hidden="true">🚆</div>
+        </div>
+
+        <div class="station-list" aria-label="Estaciones del ramal">
+          <ul>
+            <li>Villa Ballester</li>
+            <li>Bancalari</li>
+            <li>Pacheco</li>
+            <li>Benavídez</li>
+            <li>Ing. Maschwitz</li>
+            <li>Escobar</li>
+            <li>Río Luján</li>
+            <li>Otamendi</li>
+            <li>Campana</li>
+            <li>Km 83</li>
+            <li>Zárate</li>
+          </ul>
+        </div>
+
+        <div class="track-column right-track" aria-label="Sentido Zárate">
+          <div class="track-line"></div>
+          <div class="station-node active" aria-label="Villa Ballester"></div>
+          <div class="station-node" aria-label="Bancalari"></div>
+          <div class="station-node" aria-label="Pacheco"></div>
+          <div class="station-node" aria-label="Benavídez"></div>
+          <div class="station-node" aria-label="Ing. Maschwitz"></div>
+          <div class="station-node" aria-label="Escobar"></div>
+          <div class="station-node" aria-label="Río Luján"></div>
+          <div class="station-node" aria-label="Otamendi"></div>
+          <div class="station-node" aria-label="Campana"></div>
+          <div class="station-node" aria-label="Km 83"></div>
+          <div class="station-node active" aria-label="Zárate"></div>
+          <div class="train-marker train-right" aria-hidden="true">🚆</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Ramal Villa Ballester - Zárate | Línea Mitre</p>
+      <p>Diseño enfocado en el recorrido visual e intuitivo del ramal.</p>
+    </div>
+  </footer>
+  <script src="theme.js"></script>
+</body>
+</html>

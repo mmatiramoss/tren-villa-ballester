@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Villa Ballester - Zárate</title>
+  <meta name="description" content="Contacto y asistencia para el servicio Villa Ballester - Zárate de la Línea Mitre. Información de estaciones y consultas." />
+  <link rel="stylesheet" href="css1.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Tren Villa Ballester</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="accesibilidad.html">Accesibilidad</a>
+        <a href="contacto.html" class="active" aria-current="page">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search-bar" role="search" action="#" aria-label="Buscar estación, viaje, línea o ramal">
+          <input class="search-input" type="search" placeholder="Buscar estación, viaje, línea o ramal..." aria-label="Buscar estación, viaje, línea o ramal" />
+        </form>
+        <div class="header-tools">
+          <button type="button" class="icon-button" aria-label="Favoritos">★ Favoritos</button>
+          <div class="clock" id="site-clock" aria-live="polite">00:00:00</div>
+          <button type="button" class="icon-button" id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">Contacto y asistencia</p>
+        <h1>Soporte para el ramal Villa Ballester - Zárate</h1>
+        <p>Encuentra información de contacto para consultas sobre servicios, accesibilidad, estaciones y horarios. Nuestro objetivo es ayudarte a viajar de forma segura y cómoda.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#info">Ver datos</a>
+          <a class="btn btn-secondary" href="#consultas">Enviar consulta</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-labelledby="contacto-title">
+        <h2 id="contacto-title">Puntos de contacto</h2>
+        <ul class="service-list">
+          <li><strong>Línea Mitre:</strong> atención al pasajero</li>
+          <li><strong>Estaciones principales:</strong> Villa Ballester y Zárate</li>
+          <li><strong>Asistencia:</strong> servicios de accesibilidad y orientación</li>
+          <li><strong>Horario de atención:</strong> 6:00 - 20:00</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="overview container" id="info">
+      <div class="section-heading">
+        <span class="section-label">Información útil</span>
+        <h2>Canales de contacto</h2>
+      </div>
+      <div class="route-grid">
+        <article class="route-card">
+          <h3>Teléfono</h3>
+          <p>0800-123-TRAM (8726) para consultas generales y asistencia en estaciones.</p>
+        </article>
+        <article class="route-card">
+          <h3>Email</h3>
+          <p>informes@mitrelinea.com.ar para reportar dudas sobre horarios, accesibilidad y servicios.</p>
+        </article>
+      </div>
+      <div class="timeline-info">
+        <p>Si necesitás ayuda en el viaje, acercate a los puntos de atención en Villa Ballester o Zárate. Allí encontrarás asistencia para personas con movilidad reducida, señalización y orientación de ruta.</p>
+      </div>
+    </section>
+
+    <section class="map-section container" id="consultas">
+      <div class="section-heading">
+        <span class="section-label">Consulta</span>
+        <h2>Formulario de atención rápida</h2>
+      </div>
+      <div class="map-card">
+        <form class="contact-form" action="#" method="post" aria-label="Formulario de contacto para consultas sobre el ramal">
+          <label for="name">Nombre completo</label>
+          <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tunombre@email.com" required />
+
+          <label for="subject">Asunto</label>
+          <input type="text" id="subject" name="subject" placeholder="Consulta sobre horarios o accesibilidad" required />
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="5" placeholder="Escribe tu consulta aquí" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Enviar consulta</button>
+        </form>
+        <div class="map-details">
+          <p>Este formulario es una propuesta de contacto para consultas rápidas. En caso de emergencia, utiliza los canales oficiales de atención en estación o la línea telefónica.</p>
+          <ul>
+            <li>Accesibilidad: asistencia en estaciones disponibles.</li>
+            <li>Señalización: información clara en todas las paradas.</li>
+            <li>Atención prioritaria a personas con movilidad reducida.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Ramal Villa Ballester - Zárate | Línea Mitre</p>
+      <p>Contacto institucional adaptado a un diseño institucional y accesible.</p>
+    </div>
+  </footer>
+  <script src="theme.js"></script>
+</body>
+</html>
